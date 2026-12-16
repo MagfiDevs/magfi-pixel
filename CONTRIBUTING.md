@@ -78,6 +78,9 @@ sandbox.
 
 ### Editing the template
 
+These steps are for template development only; end users install the template
+from the [Community Template Gallery](https://tagmanager.google.com/gallery/#/owners/MagfiDevs/templates/magfi-pixel).
+
 1. Open the [GTM Template Editor](https://tagmanager.google.com/) in a
    workspace you own (a personal sandbox container is fine).
 2. Create a new **Tag template** and use the **Import** action in the editor
