@@ -4,12 +4,12 @@ Google Tag Manager (GTM) template for tracking ad clicks and conversions on your
 
 ## Supported Events
 
-- Page View
+- Page view
 - Purchase
 - Lead
-- Sign Up
-- Add to Cart
-- Custom Events
+- Sign up
+- Add to cart
+- Custom event
 
 ## Features
 
@@ -20,10 +20,15 @@ Google Tag Manager (GTM) template for tracking ad clicks and conversions on your
 
 ## Setup
 
-1. Import `template.tpl` into GTM Template Editor
-2. Create a new tag using the Magfi Conversion Tracking Tag template
-3. Enter your Tracking ID
-4. Select the event type and configure triggers
+Install the template from the [Google Tag Manager Community Template Gallery](https://tagmanager.google.com/gallery/#/owners/MagfiDevs/templates/magfi-pixel):
+
+1. In your GTM web container, go to **Templates** and click **Search Gallery** under **Tag Templates**
+2. Search for "Magfi", select **Magfi Conversion Tracking Tag** and click **Add to workspace**
+3. Go to **Tags**, create a new tag and choose **Magfi Conversion Tracking Tag** as the tag type
+4. Enter your **Tracking ID**
+5. Select the **Event type**
+6. Add a trigger for the event and save the tag
+7. **Publish** the container
 
 ## Cookies
 

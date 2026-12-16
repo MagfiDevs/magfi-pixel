@@ -17,6 +17,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - The template display name, field labels, description and icon now follow the
   Google Tag Manager template style guide. Display-only change; no behaviour
   change.
+- README setup instructions now install the template from the Google Tag
+  Manager Community Template Gallery instead of importing `template.tpl`
+  manually. Documentation only; no behaviour change.
 
 ## [1.0.0] - 2026-05-12
 
