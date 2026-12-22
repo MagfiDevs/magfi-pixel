@@ -7,7 +7,8 @@ sitenin GTM container'ından `events.magfiads.com`'a taşıyan Google Tag Manage
 Her şey tek dosyada: `template.tpl` (`___SECTION___` bölümleri). Build, paket yöneticisi ve bağımlılık yok.
 
 `magfi-pixel-js` aynı sözleşmenin düz script versiyonudur. Burada davranış değişirse orada da değiştir
-(ve tersi); tek fark endpoint yolu: `/gtm/` burada (`template.tpl:154`), `/js/` orada.
+(ve tersi); sözleşmede tek fark endpoint yolu: `/gtm/` burada (`template.tpl:154`), `/js/` orada.
+Sözleşme dışı kod farkları "Bilinen tuzaklar"da.
 
 ## Komutlar
 
@@ -51,7 +52,7 @@ Import et, **Tests** sekmesinde Run. Düzenleme ve gerçek container testi adım
 - Kodda kullanılan her API için `___WEB_PERMISSIONS___` (`:304`) güncel olmalı. Yeni çerez adı
   `set_cookies` (`:340`) ve `get_cookies` (`:430`) listelerine birlikte eklenir. Yeni izin/endpoint/çerez
   GTM Gallery review'unu etkiler; PR açıklamasında belirt (`CONTRIBUTING.md`).
-- Davranış değişikliğine `___TESTS___` senaryosu ekle (şu an 7 senaryo, `:559-772`).
+- Davranış değişikliğine `___TESTS___` senaryosu ekle (şu an 7 senaryo, `:559-804`).
 - Yayın: `metadata.yaml` sürümleri yeni → eski sıralı (759e212); sıra bozulursa Gallery reddeder.
   `template.tpl` değişince en üste o commit SHA'sıyla kayıt ekle. Adımlar `CONTRIBUTING.md` "Releasing";
   Gallery kurulum akışı `README.md`.
